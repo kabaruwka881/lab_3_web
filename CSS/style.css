@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+h3 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+table th {
+    background-color: #f0f0f0;
+    padding: 12px;
+    text-align: left;
+    font-weight: bold;
+    border: 1px solid black;
+}
+
+table td {
+    padding: 10px 12px;
+    border: 1px solid black;
+}
+
+button,
+input[type="button"],
+select {
+    padding: 5px 10px;
+    color: black;
+    border: 1px solid black;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 10px auto;
+
+}
+
+form {
+    margin-bottom: 10px;
+}
+
+fieldset {
+    border: 1px solid black;
+    margin: 0 0 10px;
+    padding: 10px;
+}
+
+legend {
+    font-weight: bold;
+}
+
+label {
+    margin-right: 15px;
+}
+
+#chart-error {
+    color: red;
+    min-height: 18px;
+}
+
+svg {
+    display: none;
+    width: 800px;
+    height: 400px;
+}
+
+svg path,
+line {
+    fill: none;
+    stroke: black;
+    width: 1px;
+}
+
+svg text {
+    font: 8px Verdana;
+}
